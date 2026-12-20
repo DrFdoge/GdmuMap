@@ -1,0 +1,78 @@
+{
+  "map": {
+    "width": 1600,
+    "height": 1200,
+    "metersPerPixel": 0.28,
+    "rotationDeg": 0,
+    "anchor": { "lat": 31.2304, "lng": 121.4737, "x": 800, "y": 580 }
+  },
+  "categories": [
+    { "id": "building", "name": "建筑",     "color": "#4fc3f7", "shape": "square" },
+    { "id": "teaching", "name": "教学相关", "color": "#66bb6a", "shape": "square" },
+    { "id": "road",     "name": "道路",     "color": "#7a8794" },
+    { "id": "food",     "name": "餐饮消费", "color": "#e57373", "shape": "circle" }
+  ],
+  "points": [
+    {
+      "id": "east-teach-a", "name": "东-教学楼A", "category": "teaching",
+      "type": "point", "x": 630, "y": 380, "importance": 4,
+      "tags": ["上课", "东区"],
+      "desc": "东校区教学楼 A 栋，含普通教室与多媒体教室。",
+      "content": [
+        { "type": "text", "text": "共 5 层，1-3 层为普通教室，4-5 层为多媒体教室。" }
+      ]
+    },
+    {
+      "id": "east-teach-b", "name": "东-教学楼B", "category": "teaching",
+      "type": "point", "x": 1030, "y": 380, "importance": 3,
+      "tags": ["上课", "东区"],
+      "desc": "东校区教学楼 B 栋，含实验室。",
+      "content": [
+        { "type": "text", "text": "共 4 层，主要为理科实验室。" }
+      ]
+    },
+    {
+      "id": "east-dorm", "name": "东-宿舍区", "category": "building",
+      "type": "point", "x": 630, "y": 780, "importance": 3,
+      "tags": ["住宿"],
+      "desc": "东校区学生宿舍。",
+      "content": [
+        { "type": "text", "text": "共 4 栋宿舍楼。" }
+      ]
+    },
+    {
+      "id": "east-canteen", "name": "东-食堂", "category": "food",
+      "type": "point", "x": 1030, "y": 780, "importance": 4,
+      "tags": ["吃饭"],
+      "desc": "东校区食堂。",
+      "content": [
+        { "type": "text", "text": "提供约 30 个窗口，营业时间 6:30-19:30。" }
+      ]
+    },
+    {
+      "id": "east-gate", "name": "东-北门", "category": "building",
+      "type": "point", "x": 800, "y": 100, "importance": 2,
+      "tags": ["出入口"],
+      "desc": "东校区北门。",
+      "content": [
+        { "type": "text", "text": "开放时间 6:00-22:00。" }
+      ]
+    },
+    {
+      "id": "east-road-ew", "name": "东-东西主干道", "category": "road",
+      "type": "road",
+      "path": [[100, 580], [1500, 580]],
+      "width": 40, "color": "#22303f", "opacity": 0.9,
+      "importance": 2, "tags": ["主干道"],
+      "desc": "东校区东西主干道。"
+    },
+    {
+      "id": "east-road-ns", "name": "东-南北主干道", "category": "road",
+      "type": "road",
+      "path": [[800, 100], [800, 1100]],
+      "width": 36, "color": "#22303f", "opacity": 0.9,
+      "importance": 2, "tags": ["主干道"],
+      "desc": "东校区南北主干道。"
+    }
+  ]
+}

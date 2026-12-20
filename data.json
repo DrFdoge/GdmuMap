@@ -1,0 +1,253 @@
+{
+  "map": {
+    "width": 2000,
+    "height": 1500,
+    "metersPerPixel": 0.25,
+    "rotationDeg": 0,
+    "anchor": { "lat": 31.2304, "lng": 121.4737, "x": 1020, "y": 780 }
+  },
+
+  "categories": [
+    { "id": "building", "name": "建筑",     "color": "#4fc3f7", "shape": "square" },
+    { "id": "teaching", "name": "教学相关", "color": "#66bb6a", "shape": "square" },
+    { "id": "road",     "name": "道路",     "color": "#7a8794" },
+    { "id": "area",     "name": "区域",     "color": "#ffa726" },
+    { "id": "service",  "name": "服务设施", "color": "#ef5350", "shape": "circle" },
+    { "id": "sports",   "name": "运动设施", "color": "#ff9800", "shape": "circle" },
+    { "id": "gate",     "name": "校门",     "color": "#90a4ae", "shape": "circle" },
+    { "id": "food",     "name": "餐饮消费", "color": "#e57373", "shape": "circle" }
+  ],
+
+  "points": [
+    {
+      "id": "library", "name": "图书馆", "category": "teaching",
+      "type": "point", "x": 720, "y": 460,
+      "importance": 5, "shape": "diamond",
+      "tags": ["学习", "借书", "自习"],
+      "desc": "校园中心图书馆，藏书丰富，提供自习室和电子阅览室。",
+      "content": [
+        { "type": "text",  "text": "图书馆共五层：一层借阅大厅，二层社科图书，三层科技图书，四层期刊阅览室，五层自习区。" },
+        { "type": "image", "src": "https://picsum.photos/seed/library/600/400", "caption": "图书馆外景" },
+        { "type": "text",  "text": "开放时间：周一至周日 7:30 - 22:30。" },
+        { "type": "link",  "href": "https://example.com/library", "text": "图书馆官网" }
+      ]
+    },
+    {
+      "id": "admin", "name": "行政楼", "category": "building",
+      "type": "point", "x": 720, "y": 240,
+      "importance": 3, "tags": ["办公", "教务处"],
+      "desc": "学校行政部门所在地，教务处、学工处均在此。",
+      "content": [ { "type": "text", "text": "一楼为综合服务大厅，可办理学籍、成绩证明等业务。" } ]
+    },
+    {
+      "id": "teach-1", "name": "第一教学楼", "category": "teaching",
+      "type": "point", "x": 460, "y": 420,
+      "importance": 4, "tags": ["上课", "教室"],
+      "desc": "第一教学楼，主要承担公共基础课教学。",
+      "content": [
+        { "type": "text",  "text": "共 6 层，1-3 层为普通教室，4-6 层为多媒体教室。" },
+        { "type": "image", "src": "https://picsum.photos/seed/teach1/600/400", "caption": "第一教学楼" }
+      ]
+    },
+    {
+      "id": "teach-2", "name": "第二教学楼", "category": "teaching",
+      "type": "point", "x": 1450, "y": 420,
+      "importance": 4, "tags": ["上课", "阶梯教室"],
+      "desc": "第二教学楼，含多个大型阶梯教室。",
+      "content": [ { "type": "text", "text": "共 5 层，一层设有报告厅。" } ]
+    },
+    {
+      "id": "lab", "name": "实验楼", "category": "teaching",
+      "type": "point", "x": 600, "y": 1050,
+      "importance": 4, "shape": "triangle", "tags": ["实验", "物理", "化学"],
+      "desc": "理工科实验教学楼，含物理、化学、生物实验室。",
+      "content": [ { "type": "text", "text": "实验楼 1-2 层为物理实验室，3-4 层为化学实验室，5 层为生物实验室。" } ]
+    },
+    {
+      "id": "dorm", "name": "宿舍区", "category": "building",
+      "type": "point", "x": 400, "y": 255,
+      "importance": 3, "tags": ["住宿", "生活"],
+      "desc": "学生宿舍区，共 8 栋楼。",
+      "content": [ { "type": "text", "text": "宿舍区配有洗衣房、开水房、快递柜。" } ]
+    },
+    {
+      "id": "canteen", "name": "食堂", "category": "food",
+      "type": "point", "x": 720, "y": 1000,
+      "importance": 5, "tags": ["吃饭", "学生餐厅"],
+      "desc": "学生食堂，共三层，提供多种风味餐饮。",
+      "content": [
+        { "type": "text",  "text": "一层为大众窗口，二层为风味小吃，三层为教工餐厅。" },
+        { "type": "image", "src": "https://picsum.photos/seed/canteen/600/400", "caption": "食堂内部" },
+        { "type": "text",  "text": "营业时间：6:30-9:00 / 11:00-13:30 / 17:00-19:30。" }
+      ]
+    },
+    {
+      "id": "cafe", "name": "咖啡厅", "category": "food",
+      "type": "point", "x": 1100, "y": 900,
+      "importance": 2, "tags": ["咖啡", "休闲"],
+      "desc": "校园咖啡厅，适合小憩和小组讨论。",
+      "content": [ { "type": "text", "text": "提供咖啡、奶茶和简餐，营业至晚上 22:00。" } ]
+    },
+    {
+      "id": "supermarket", "name": "超市", "category": "service",
+      "type": "point", "x": 1100, "y": 1050,
+      "importance": 3, "tags": ["购物", "日用品"],
+      "desc": "校园超市，售卖日用百货和零食饮料。",
+      "content": [ { "type": "text", "text": "营业时间 8:00-22:30。" } ]
+    },
+    {
+      "id": "clinic", "name": "医务室", "category": "service",
+      "type": "point", "x": 900, "y": 900,
+      "importance": 4, "shape": "diamond", "color": "#ef5350",
+      "tags": ["医疗", "急救"],
+      "desc": "校园医务室，提供基础诊疗和急救服务。",
+      "content": [ { "type": "text", "text": "门诊时间 8:00-20:00，急诊电话：xxxx-xxxxxxx。" } ]
+    },
+    {
+      "id": "post", "name": "快递站", "category": "service",
+      "type": "point", "x": 520, "y": 660,
+      "importance": 2, "tags": ["快递", "取件"],
+      "desc": "校园快递收发站。",
+      "content": [ { "type": "text", "text": "营业时间 9:00-19:00，支持多家快递代收。" } ]
+    },
+    {
+      "id": "gym", "name": "体育馆", "category": "sports",
+      "type": "point", "x": 1450, "y": 1050,
+      "importance": 4, "shape": "star", "tags": ["羽毛球", "篮球", "健身"],
+      "desc": "室内体育馆，含羽毛球、篮球、乒乓球场地。",
+      "content": [
+        { "type": "text",  "text": "体育馆内设 12 片羽毛球场、2 片篮球场、8 张乒乓球台。" },
+        { "type": "video", "src": "https://www.w3schools.com/html/mov_bbb.mp4", "poster": "https://picsum.photos/seed/gym/600/400" }
+      ]
+    },
+    {
+      "id": "basketball", "name": "篮球场", "category": "sports",
+      "type": "point", "x": 1010, "y": 1180,
+      "importance": 3, "tags": ["篮球"],
+      "desc": "室外篮球场，共 4 片场地。",
+      "content": [ { "type": "text", "text": "开放时间 6:00-22:00。" } ]
+    },
+    {
+      "id": "tennis", "name": "网球场", "category": "sports",
+      "type": "point", "x": 1450, "y": 710,
+      "importance": 2, "tags": ["网球"],
+      "desc": "室外网球场，共 2 片。",
+      "content": [ { "type": "text", "text": "需预约使用。" } ]
+    },
+    {
+      "id": "gate-n", "name": "北门", "category": "gate",
+      "type": "point", "x": 1020, "y": 60,
+      "importance": 3, "tags": ["出入口"],
+      "desc": "校园北门，靠近地铁站。",
+      "content": [ { "type": "text", "text": "北门 6:00-23:00 开放，机动车可通行。" } ]
+    },
+    {
+      "id": "gate-s", "name": "南门", "category": "gate",
+      "type": "point", "x": 1020, "y": 1420,
+      "importance": 3, "tags": ["出入口"],
+      "desc": "校园南门，临近公交站。",
+      "content": [ { "type": "text", "text": "南门 6:00-22:30 开放。" } ]
+    },
+    {
+      "id": "gate-e", "name": "东门", "category": "gate",
+      "type": "point", "x": 1880, "y": 780,
+      "importance": 2, "tags": ["出入口"],
+      "desc": "校园东门，通往教师公寓区。",
+      "content": [ { "type": "text", "text": "东门 7:00-21:00 开放。" } ]
+    },
+    {
+      "id": "gate-w", "name": "西门", "category": "gate",
+      "type": "point", "x": 120, "y": 780,
+      "importance": 2, "tags": ["出入口"],
+      "desc": "校园西门，临近校外商业街。",
+      "content": [ { "type": "text", "text": "西门 6:30-22:00 开放。" } ]
+    },
+    {
+      "id": "road-main-ew", "name": "东西主干道", "category": "road",
+      "type": "road",
+      "path": [[100, 780], [1900, 780]],
+      "width": 40, "color": "#22303f", "opacity": 0.9,
+      "importance": 2, "tags": ["主干道", "东西向"],
+      "desc": "连接西门与东门的主干道。",
+      "content": [ { "type": "text", "text": "东西主干道贯穿校园，是主要交通干道，两侧设人行道。" } ]
+    },
+    {
+      "id": "road-main-ns", "name": "南北主干道", "category": "road",
+      "type": "road",
+      "path": [[1020, 80], [1020, 1420]],
+      "width": 40, "color": "#22303f", "opacity": 0.9,
+      "importance": 2, "tags": ["主干道", "南北向"],
+      "desc": "连接北门与南门的主干道。",
+      "content": [ { "type": "text", "text": "南北主干道贯穿校园南北，与东西主干道在中心广场交汇。" } ]
+    },
+    {
+      "id": "road-ring", "name": "校园环路", "category": "road",
+      "type": "road",
+      "path": [[330, 330], [1700, 330], [1700, 1220], [330, 1220], [330, 330]],
+      "width": 24, "color": "#1b2735", "opacity": 0.9,
+      "importance": 2, "tags": ["环路", "慢跑"],
+      "desc": "环绕教学区的环形道路，适合慢跑和骑行。",
+      "content": [ { "type": "text", "text": "环路边设有健身步道，全长约 1.2 公里。" } ]
+    },
+    {
+      "id": "road-lib", "name": "图书馆前路", "category": "road",
+      "type": "road",
+      "path": [[720, 780], [720, 540]],
+      "width": 16, "color": "#3a4a5c", "opacity": 0.85,
+      "importance": 1, "tags": ["支路"],
+      "desc": "连接主干道与图书馆的支路。",
+      "content": [ { "type": "text", "text": "图书馆前路两侧种有樱花树，春季景观良好。" } ]
+    },
+    {
+      "id": "area-playground", "name": "操场", "category": "area",
+      "type": "area",
+      "polygon": [[540, 1020], [860, 1020], [860, 1220], [540, 1220]],
+      "color": "#ffa726", "fillOpacity": 0.14, "pattern": "hatch",
+      "importance": 3, "tags": ["运动", "跑步", "足球"],
+      "desc": "400 米标准跑道操场，中央为足球场。",
+      "content": [
+        { "type": "text",  "text": "操场设有 400 米标准跑道（8 道），中央为天然草坪足球场。" },
+        { "type": "image", "src": "https://picsum.photos/seed/playground/600/400", "caption": "操场全景" }
+      ]
+    },
+    {
+      "id": "area-plaza", "name": "中心广场", "category": "area",
+      "type": "area",
+      "polygon": [[910, 540], [1130, 540], [1130, 660], [910, 660]],
+      "color": "#5c7fa8", "fillOpacity": 0.12, "pattern": "shade",
+      "importance": 2, "tags": ["广场", "集会"],
+      "desc": "校园中心广场，常用于社团活动与集会。",
+      "content": [ { "type": "text", "text": "广场中央有喷泉，周边设有休息座椅。" } ]
+    },
+    {
+      "id": "area-parking", "name": "停车场", "category": "area",
+      "type": "area",
+      "polygon": [[1280, 1240], [1520, 1240], [1520, 1360], [1280, 1360]],
+      "color": "#5c7fa8", "fillOpacity": 0.12, "pattern": "shade",
+      "importance": 2, "tags": ["停车", "车辆"],
+      "desc": "校园停车场，供教职工与访客使用。",
+      "content": [ { "type": "text", "text": "停车场共 60 个车位，教职工凭卡免费停放。" } ]
+    },
+    {
+      "id": "area-lake", "name": "明湖", "category": "area",
+      "type": "area",
+      "polygon": [[1440, 1060], [1840, 1060], [1840, 1300], [1440, 1300]],
+      "color": "#2f6fa8", "fillOpacity": 0.14, "pattern": "shade",
+      "importance": 2, "tags": ["湖", "景观"],
+      "desc": "校园人工湖，湖畔设有步道。",
+      "content": [
+        { "type": "text",  "text": "明湖水面约 3000 平方米，湖畔步道全长约 600 米。" },
+        { "type": "image", "src": "https://picsum.photos/seed/lake/600/400", "caption": "明湖" }
+      ]
+    },
+    {
+      "id": "area-dorm", "name": "宿舍区范围", "category": "area",
+      "type": "area",
+      "polygon": [[250, 180], [550, 180], [550, 330], [250, 330]],
+      "color": "#66bb6a", "fillOpacity": 0.10, "pattern": "shade",
+      "importance": 1, "tags": ["生活区"],
+      "desc": "宿舍区范围标识。",
+      "content": [ { "type": "text", "text": "宿舍区共 8 栋楼，1-4 栋为男生宿舍，5-8 栋为女生宿舍。" } ]
+    }
+  ]
+}

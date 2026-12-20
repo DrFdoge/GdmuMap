@@ -1,0 +1,21 @@
+{
+  "defaultCampus": "main",
+  "campuses": [
+    {
+      "id": "main",
+      "name": "主校区",
+      "svg": "./main.svg",
+      "data": "./data.json"
+    },
+    {
+      "id": "east",
+      "name": "东校区",
+      "svg": "./east.svg",
+      "data": "./east-data.json"
+    }
+  ],
+  "ui": {
+    "labelMinZoom": 0.35,
+    "rememberLastCampus": true
+  }
+}
